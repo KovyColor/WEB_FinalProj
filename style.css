@@ -1,0 +1,207 @@
+/* ======== GENERAL STYLES ======== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+header h1 {
+  font-weight: 700;
+}
+
+header nav a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* --- Sticky footer for all pages --- */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1; /* pushes footer down */
+}
+
+footer {
+  margin-top: auto;
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  width: 100%;
+}
+
+/* ======== HERO SECTION ======== */
+.hero {
+  position: relative;
+  height: 90vh;
+  background: url("images/hero.jpg") center/cover no-repeat;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+.hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero .content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* ======== COURSES ======== */
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ======== FORMS ======== */
+form input,
+form textarea {
+  border-radius: 8px;
+}
+
+form button {
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* ======== FOOTER ======== */
+footer {
+  font-size: 0.9rem;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  header nav {
+    text-align: center;
+  }
+
+  header nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+}
+
+/* === Refined Dark Mode (Stylish & Balanced) === */
+.dark-mode {
+  background-color: #121212; /* глубокий серый фон */
+  color: #f1f1f1;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Header / Navbar */
+.dark-mode header {
+  background-color: #1e1e1e !important;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+/* Hero Section */
+.dark-mode .hero {
+  background-color: #1a1a1a !important;
+  color: #f1f1f1;
+}
+
+.dark-mode .hero .overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Courses Section */
+.dark-mode section {
+  background-color: #181818 !important;
+}
+
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode p {
+  color: #f1f1f1 !important;
+}
+
+/* Cards */
+.dark-mode .card {
+  background-color: #222 !important;
+  color: #eaeaea !important;
+  border: 1px solid #333;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.dark-mode .card:hover {
+  background-color: #2a2a2a !important;
+}
+
+/* Buttons */
+.dark-mode .btn-primary {
+  background-color: #007bff !important;
+  color: white !important;
+}
+
+.dark-mode .btn-warning {
+  background-color: #ffc107 !important;
+  color: #000 !important;
+}
+
+/* Footer */
+.dark-mode footer {
+  background-color: #1a1a1a !important;
+  color: #ccc !important;
+  border-top: 1px solid #2a2a2a;
+}
+
+/* Theme Toggle Button */
+#theme-toggle {
+  background-color: transparent;
+  border: 1px solid #ccc;
+  color: white;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.dark-mode #theme-toggle {
+  border-color: #777;
+  color: #ddd;
+}
+
+#theme-toggle:hover {
+  background-color: #007bff;
+  color: #fff;
+}
